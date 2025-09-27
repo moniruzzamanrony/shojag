@@ -1,0 +1,231 @@
+@media (max-width: 1280px) {
+    .sj-container {
+        width: 100%;
+        max-width: 100%;
+      }
+      .sj-header {
+        flex-wrap: wrap;
+        padding-left: 20px;
+        padding-right: 20px;
+        gap: 10px;
+    }
+    .sj-header-logo {
+        flex-basis: 100%;
+        text-align: center;
+    }
+    .sj-hero-content-area h1 {
+        font-size: 40px;
+    }
+    .sj-section-title-area h2 {
+        font-size: 40px;
+    }
+    .sj-why-choose-single-item {
+        padding: 25px;
+        gap: 25px;
+    }
+    .sj-why-choose-single-item h2 {
+        font-size: 18px;
+    }
+    .sj-why-choose-single-item img {
+        max-width: 40px;
+    }
+    .sj-why-choose-single-item.sj-why-single-item-last {
+        grid-row: span 2;
+    }
+    .sj-why-single-item-last img {
+        width: 100px;
+        max-width: 100%;
+    }
+    .sj-how-works-area {
+        padding-top: 0;
+    }
+    .sj-how-works-content-area {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .sj-call-to-action-content {
+        padding-top: 100px;
+        padding-bottom: 100px;
+    }
+    .sj-call-to-action-content h2 {
+        font-size: 30px;
+    }
+    .sj-testimonial-area {
+        padding: 70px 0;
+    }
+    .sj-testimonial .sj-section-title-area h2 {
+        font-size: 35px;
+    }
+    .sj-testimonial-content-area {
+        padding-bottom: 0;
+    }
+    .sj-faq-left {
+        max-width: 70%;
+    }
+    .sj-faq-left h2 {
+        font-size: 30px;
+    }
+    .sj-faq-area {
+        padding-top: 70px;
+        padding-bottom: 70px;
+    }
+    .sj-faq-content-area {
+        flex-direction: column;
+    }
+    .sj-footer-top {
+        padding: 70px 20px;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 70px;
+    }
+    .sj-footer-single-widget > img {
+        max-width: 250px;
+    }
+    .sj-footer-bottom-area {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+}
+
+
+@media (max-width: 991px) and (min-width: 768px) {
+}
+
+@media (max-width: 767px) {
+  .sj-container {
+    width: 100%;
+    max-width: 100%;
+    flex-direction: column;
+  }
+  .slicknav_menu {
+    display: block;
+    background: transparent;
+    position: fixed;
+    right: 10px;
+    top: 15px;
+    z-index: 99999;
+  }
+  .sj-header {
+    align-items: flex-start;
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+  .sj-header-menu {
+    display: none;
+  }
+  .sj-how-works-content-area {
+    grid-template-columns: repeat(1, 1fr);
+    gap: 20px;
+  }
+  .sj-why-choose-us-content-area {
+    grid-template-columns: repeat(1, 1fr);
+    gap: 20px;
+    margin-bottom: 50px;
+  }
+  .sj-footer-top {
+    padding: 50px 0;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 50px;
+  }
+  .sj-faq-content-area {
+    gap: 50px;
+    flex-direction: column;
+  }
+  .sj-header-right {
+    display: none;
+  }
+  .slicknav_nav {
+    background-color: var(--primary-color);
+  }
+  .slicknav_nav li:hover {
+    background-color: var(--secondary-color);
+  }
+  .slicknav_nav a,
+  .slicknav_nav a:hover {
+    background-color: transparent;
+    color: #fff;
+  }
+  .slicknav_btn {
+    background-color: var(--primary-color);
+  }
+  .slicknav_menutxt {
+    font-family: var(--menu-font);
+    font-weight: 400;
+    font-size: 12px;
+  }
+  .sj-hero-content-area h1 {
+    font-size: 30px;
+  }
+  .sj-hero-content-area {
+    padding: 100px 10px;
+    flex-basis: 100%;
+  }
+  .sj-hero-image {
+    display: none;
+  }
+  .sj-section-title-area h2 {
+    font-size: 35px;
+  }
+  .sj-why-choose-us-area {
+    padding: 50px 0;
+  }
+  .sj-why-choose-single-item {
+    border-radius: 20px;
+    padding: 25px;
+  }
+  .sj-why-choose-single-item h2 {
+    font-size: 19px;
+  }
+  .sj-hero-image img {
+    position: unset;
+    max-width: 100%;
+  }
+  .sj-hero-shape {
+    position: unset;
+    display: none;
+  }
+  .sj-how-works-area {
+    padding-top: 0;
+    padding-bottom: 50px;
+  }
+  .sj-call-to-action-content {
+    width: 100%;
+    flex-direction: column;
+    padding-top: 60px;
+    padding-bottom: 0px;
+  }
+  .sj-call-to-action-content h2 {
+    font-size: 30px;
+  }
+  .sj-testimonial .sj-section-title-area {
+    width: 100%;
+  }
+  .sj-testimonial .sj-section-title-area h2 {
+    font-size: 25px;
+  }
+  .sj-testimonial-area {
+    padding: 50px 0;
+  }
+  .sj-faq-area {
+    padding: 50px 0;
+  }
+  .sj-faq-left h2 {
+    font-size: 30px;
+  }
+  .sj-faq-left {
+    gap: 20px;
+  }
+  .sj-faq-right {
+    width: 100%;
+  }
+  .sj-single-accordion .sj-accordion-title {
+    font-size: 18px;
+  }
+  .sj-single-accordion .sj_accordion_tab {
+    padding: 10px 20px;
+  }
+  .sj-footer-area {
+    padding: 10px;
+  }
+  .sj-footer-bottom {
+    align-items: center;
+  }
+}
